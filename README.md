@@ -12,6 +12,10 @@ Tools useful for segmenting and analyzing filaments.
 [![npe2](https://img.shields.io/badge/plugin-npe2-blue?link=https://napari.org/stable/plugins/index.html)](https://napari.org/stable/plugins/index.html)
 [![Copier](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/copier-org/copier/master/img/badge/badge-grayscale-inverted-border-purple.json)](https://github.com/copier-org/copier)
 
+<div align="center">
+<img width="270"  alt="image" src="https://github.com/user-attachments/assets/23c4263f-43e7-4a0a-9c6b-f4e9097f60ad" />
+</div>
+
 A number of tools useful for segmenting and analyzing filaments.
 Please check the [wiki](https://github.com/MontpellierRessourcesImagerie/filament-toolbox/wiki) for more information.
 
