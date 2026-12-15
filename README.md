@@ -19,6 +19,12 @@ Tools useful for segmenting and analyzing filaments.
 A number of tools useful for segmenting and analyzing filaments.
 Please check the [wiki](https://github.com/MontpellierRessourcesImagerie/filament-toolbox/wiki) for more information.
 
+Topics:
+
+Anisotropic Diffusion Filter, Ridge Filter, Frangi Filter, Meijering Filter, Sato Filter, Measure Skeleton, Measure Labels, Calculate Metrics (Dice and clDice), Local Thickness, Skeletonize, Brightest Path Tracing, Medial Axis Transform
+
+
+
 ----------------------------------
 
 This [napari] plugin was generated with [copier] using the [napari-plugin-template] (None).
